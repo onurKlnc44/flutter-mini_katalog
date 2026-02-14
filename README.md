@@ -1,17 +1,22 @@
-# mini_katalog
+# Mini Katalog Flutter Projesi
 
-A new Flutter project.
+Bu proje Flutter kullanılarak geliştirilmiş bir mini e-ticaret katalog uygulamasıdır.
 
-## Getting Started
+## Özellikler
 
-This project is a starting point for a Flutter application.
+- Ürün listeleme (GridView)
+- Arama filtresi
+- Kategori filtreleme
+- Ürün detay sayfası
+- Sepet sistemi
+- Toplam fiyat hesaplama
+- Hero animasyon
+- Material 3 tasarım
 
-A few resources to get you started if this is your first Flutter project:
+## Kullanılan Teknolojiler
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- ChangeNotifier (State Management)
+- Git & GitHub
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
